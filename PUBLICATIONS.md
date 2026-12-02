@@ -24,8 +24,21 @@
 - Public release: 2026-08-19
 - Status: **Preprint / Public**
 
+### 3. 草輓馬 / Ban'ei AI Challenge
+
+**大津 岳広 / Takehiro Otsu**  
+**「草輓馬（Ban'ei AI Challenge）：非定常抵抗・回復トレードオフ・不能案件混入下におけるAI実務遂行および証明付き撤退の決定論的ベンチマーク提案」**  
+*発見と検証の分離、証明付き棄却、および三レジームの比較*
+
+- jXiv: 7298
+- DOI: https://doi.org/10.51094/jxiv.7298
+- ORCID: https://orcid.org/0009-0001-8888-6277
+- Public release: 2026-12-02
+- License: CC BY-NC-ND 4.0
+- Status: **Preprint / Public**
+
 ## Publication boundary
 
-上記2報はjXiv上で公開されたプレプリントです。査読済み学術誌論文、査読完了、第三者による推奨・承認を意味するものではありません。
+上記3報はjXiv上で公開されたプレプリントです。査読済み学術誌論文、査読完了、第三者による推奨・承認を意味するものではありません。
 
 GitHub上の実装・設計資料とプレプリント本文の間に差異がある場合は、それぞれの版・公開日時を区別して参照してください。
